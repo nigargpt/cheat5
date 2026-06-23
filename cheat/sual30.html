@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sadə Sayğac Sistemi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f7f9fa;
+        }
+        .counter-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            display: inline-block;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        #sayEkranı {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #333333;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 5px;
+            border: none;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+        .artir-btn {
+            background-color: #28a745; 
+            color: white;
+        }
+        .artir-btn:hover {
+            background-color: #218838;
+        }
+        .azald-btn {
+            background-color: #dc3545; 
+            color: white;
+        }
+        .azald-btn:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="counter-box">
+        <h3>Sayğac (Counter)</h3>
+        
+        <div id="sayEkranı">0</div>
+        
+        <button id="azaldBtn" class="azald-btn">Azald</button>
+        <button id="artirBtn" class="artir-btn">Artır</button>
+    </div>
+
+    <script>
+        let say = 0;
+
+        let ekran = document.getElementById("sayEkranı");
+        let artirDuyme = document.getElementById("artirBtn");
+        let azaldDuyme = document.getElementById("azaldBtn");
+
+        artirDuyme.addEventListener("click", function() {
+            say = say + 1;       
+            ekran.textContent = say; 
+        });
+
+        azaldDuyme.addEventListener("click", function() {
+            say = say - 1;    
+            ekran.textContent = say; 
+        });
+    </script>
+
+</body>
+</html>

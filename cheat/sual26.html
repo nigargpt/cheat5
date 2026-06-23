@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Platform</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111111; 
+            color: white;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .navbar {
+            width: 100%;
+            background-color: #000000;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .main-content {
+            margin: 40px 0;
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .movie-card {
+            background-color: #222222; 
+            width: 320px;
+            padding: 20px;
+            border-radius: 4px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .poster {
+            width: 100%;
+            height: 220px;
+            background-image: url('interstellar.jpg'); 
+            background-size: cover;
+            background-position: center;
+            background-color: #333;
+            border-radius: 2px;
+            margin-bottom: 15px;
+        }
+
+        .movie-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .imdb-rating {
+            font-size: 13px;
+            color: #aaaaaa;
+            margin-bottom: 10px;
+        }
+
+        .imdb-link {
+            display: inline-block;
+            color: #7b2cbf; 
+            font-size: 13px;
+            text-decoration: underline;
+            margin-bottom: 15px;
+        }
+
+        .movie-video {
+            width: 100%;
+            border-radius: 2px;
+            background-color: #000;
+        }
+
+        .movie-table {
+            width: 90%;
+            max-width: 800px;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+        }
+
+        .movie-table th, .movie-table td {
+            border: 1px solid #444444;
+            padding: 8px 12px;
+            text-align: left;
+            font-size: 13px;
+        }
+
+        .movie-table th {
+            background-color: #151515;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .movie-table td {
+            color: #cccccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        ★ Movie Platform
+    </div>
+
+    <div class="main-content">
+        <div class="movie-card">
+            <div class="poster"></div>
+            
+            <div class="movie-title">Interstellar</div>
+            <div class="imdb-rating">IMDb: 9.0</div>
+            <a href="#" class="imdb-link">IMDb Link</a>
+            
+            <video class="movie-video" controls>
+                <source src="movie.mp4" type="video/mp4">
+                Brauzeriniz video teqini dəstəkləmir.
+            </video>
+        </div>
+    </div>
+
+    <table class="movie-table">
+        <thead>
+            <tr>
+                <th>Film</th>
+                <th>Janr</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Interstellar</td>
+                <td>Science Fiction</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

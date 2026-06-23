@@ -1,0 +1,11 @@
+div {
+    background-color: gray;    /* Fon rəngi boz */
+    padding: 20px;             /* Daxili boşluq 20px */
+    color: white;              /* Mətn rəngi ağ */
+    margin-bottom: 20px;       /* Şəkillə arasında boşluq olsun deyə əlavə margin */
+}
+
+/* img (şəkil) elementi üçün dizayn qaydaları */
+img {
+    opacity: 0.4;              /* Şəffaflıq 40% (0.4 kimi yazılır) */
+}

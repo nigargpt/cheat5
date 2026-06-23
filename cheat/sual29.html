@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sadə Kalkulyator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f9f9f9;
+        }
+        .calculator-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+        input {
+            padding: 8px;
+            font-size: 16px;
+            width: 100px;
+            margin: 5px;
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 5px;
+            width: 50px;
+        }
+        #netice {
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="calculator-box">
+        <h3>Sadə Kalkulyator</h3>
+        
+        <input type="number" id="eded1" placeholder="Ədəd 1">
+        <input type="number" id="eded2" placeholder="Ədəd 2">
+        
+        <br><br>
+        
+        <button id="toplaBtn">+</button>
+        <button id="cixBtn">−</button>
+        
+        <div id="netice">Nəticə: 0</div>
+    </div>
+
+    <script>
+        let input1 = document.getElementById("eded1");
+        let input2 = document.getElementById("eded2");
+        let toplaDuyme = document.getElementById("toplaBtn");
+        let cixDuyme = document.getElementById("cixBtn");
+        let neticeQutusu = document.getElementById("netice");
+
+        toplaDuyme.addEventListener("click", function() {
+            let sayi1 = Number(input1.value);
+            let sayi2 = Number(input2.value);
+            
+            let cem = sayi1 + sayi2;
+            
+            neticeQutusu.textContent = "Nəticə: " + cem;
+        });
+
+        cixDuyme.addEventListener("click", function() {
+            let sayi1 = Number(input1.value);
+            let sayi2 = Number(input2.value);
+            
+            let ferq = sayi1 - sayi2;
+            
+            neticeQutusu.textContent = "Nəticə: " + ferq;
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Azerbaijan</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 30px;
+            color: #000000;
+            line-height: 1.5;
+        }
+
+        .main-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .nav-links {
+            margin-bottom: 25px;
+        }
+
+        .nav-links a {
+            color: #8a2be2;
+            text-decoration: underline;
+            font-size: 14px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+        }
+
+        .travel-img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .img-caption {
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .tour-table {
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        .tour-table th, .tour-table td {
+            border: 1px solid #000000;
+            padding: 4px 8px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        .tour-table th {
+            font-weight: bold;
+        }
+
+        .booking-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 200px; 
+        }
+
+        .booking-form input {
+            padding: 4px 8px;
+            border: 1px solid #767676;
+            border-radius: 2px;
+            font-size: 13px;
+            font-family: Arial, sans-serif;
+        }
+
+        .booking-form button {
+            width: fit-content;
+            padding: 4px 10px;
+            background-color: #efefef;
+            border: 1px solid #767676;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+
+        .booking-form button:hover {
+            background-color: #e5e5e5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-title">✈ Travel Azerbaijan</div>
+
+    <div class="nav-links">
+        <a href="#">Turlar</a> | <a href="#">Şəhərlər</a> | <a href="#">Əlaqə</a>
+    </div>
+
+    <div class="section-title">Bakı</div>
+    <img src="baku.jpg" alt="Bakı mənzərəsi" class="travel-img" width="450">
+    <div class="img-caption">Bakının gözəl mənzərələri.</div>
+
+    <div class="section-title">Tur Paketləri</div>
+    <table class="tour-table">
+        <thead>
+            <tr>
+                <th>Tur</th>
+                <th>Qiymət</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Bakı Turu</td>
+                <td>250 AZN</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="section-title">Rezervasiya</div>
+    <form class="booking-form" onsubmit="return false;">
+        <input type="text" placeholder="Ad">
+        <input type="email" placeholder="Email">
+        <input type="tel" placeholder="Telefon">
+        <input type="date">
+        <input type="number" placeholder="Nəfər sayı">
+        <button type="submit">Rezervasiya et</button>
+    </form>
+
+</body>
+</html>

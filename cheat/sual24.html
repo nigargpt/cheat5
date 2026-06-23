@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Fon Rəngini Dəyişdir</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+
+        /* Fon rəngi dəyişəcək elementimiz */
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: lightgray; /* İlkin rəng: Boz */
+            margin: 20px auto;
+            border-radius: 8px;
+            transition: background-color 0.3s ease; /* Rəng keçidinin yumşaq olması üçün */
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box"></div>
+
+    <button id="rengBtn">Rəngi Dəyiş</button>
+
+    <script>
+        let qutu = document.querySelector(".box");
+        
+        let duyme = document.getElementById("rengBtn");
+
+        duyme.addEventListener("click", function() {
+            
+            if (qutu.style.backgroundColor === "royalblue") {
+                qutu.style.backgroundColor = "lightgray";
+            } else {
+                qutu.style.backgroundColor = "royalblue"; 
+            }
+        });
+    </script>
+
+</body>
+</html>

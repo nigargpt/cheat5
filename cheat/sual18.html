@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Horizontal Scroll Kartlar</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #ffffff;
+            margin: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .scroll-container {
+            width: 100%;
+            border: 2px solid #000000;  
+            padding: 15px;
+            overflow-x: auto;        
+            white-space: nowrap;    
+            box-sizing: border-box;
+        }
+
+        .card {
+            display: inline-flex;      
+            justify-content: center;
+            align-items: center;
+            width: 200px;             
+            height: 120px;           
+            background-color: #add8e6; 
+            color: #000000;
+            font-size: 18px;
+            font-weight: bold;
+            margin-right: 15px;       
+            border-radius: 4px;
+        }
+
+        .card:last-child {
+            margin-right: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Horizontal Scroll</h2>
+
+    <div class="scroll-container">
+        <div class="card">1</div>
+        <div class="card">2</div>
+        <div class="card">3</div>
+        <div class="card">4</div>
+        <div class="card">5</div>
+        <div class="card">6</div>
+    </div>
+
+</body>
+</html>
